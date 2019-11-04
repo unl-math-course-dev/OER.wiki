@@ -1,2 +1,3 @@
 Welcome to the OER wiki!
 
+Edit needed for PreCalc Horizontal and Vertical compressions.  How do we handle the factors? What if instead of of talking about |a| and a/|a| we dropped this specific language and talked about what happens to graphs and what happens to points.  In other words cut some fo the technical from the definition in favor of more examples and more intuition.
